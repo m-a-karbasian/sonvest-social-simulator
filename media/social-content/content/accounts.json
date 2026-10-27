@@ -1,0 +1,25 @@
+{
+  "instagram": {
+    "username": "sonvest",
+    "displayName": "سانوست | SONVEST",
+    "profileImage": "shared/sonvest-avatar.jpg",
+    "verified": false,
+    "category": "Solar energy equipment supplier",
+    "bio": "تأمین پنل خورشیدی و تجهیزات برای کسب‌وکارها ☀️\nاستعلام شفاف قیمت و موجودی\n👇 بررسی نیاز کسب‌وکار",
+    "link": "sonvest — business needs assessment",
+    "followers": 4820,
+    "following": 96,
+    "posts": 86,
+    "demo": true
+  },
+  "linkedin": {
+    "name": "SONVEST | سانوست",
+    "profileImage": "shared/sonvest-avatar.jpg",
+    "tagline": "Solar panels, inverters, batteries and emergency power packages for businesses — with transparent quotations.",
+    "industry": "Renewable Energy Equipment",
+    "location": "Iran",
+    "followers": 2184,
+    "employees": "11-50 employees",
+    "demo": true
+  }
+}

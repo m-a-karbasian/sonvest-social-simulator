@@ -1,0 +1,16 @@
+{
+  "campaigns": [
+    {
+      "id": "business-continuity",
+      "name": "Business Power Continuity",
+      "nameFa": "برق پایدار کسب‌وکار",
+      "description": "Awareness → consideration campaign for small and medium businesses that lose sales during power outages. Leads with the outage problem, introduces emergency power packages and drives DMs and needs-assessment requests."
+    },
+    {
+      "id": "buying-guide",
+      "name": "Solar Buying Guide",
+      "nameFa": "راهنمای خرید",
+      "description": "Educational series that helps buyers decide between grid-tied, hybrid and off-grid systems before requesting a quotation."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "file": "images/growatt-hope-5-0l-lw-b1.webp",
+    "sha256": "5ef2137b79f29799155b4039c9102def6ab89c2db27040bebccd5c6e4178ec47",
+    "sources": [
+      {
+        "key": "growatt-hope-5.0l-lw-b1",
+        "product_ids": [
+          213
+        ],
+        "source_page": "https://en.growatt.com/products/hope-5.0l-lw-b1",
+        "source_image": "https://en.growatt.com/upload/image/5.0.png",
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "local_path": "images/growatt-hope-5.0l-lw-b1.png",
+        "width": 4028,
+        "height": 4028,
+        "sha256": "63b63c1c3a073125873f988f1bea9815a36ac9ba8d6de3c206cfcae54f3fadbf",
+        "reviewed_at_jalali": "1405/07/22",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified",
+        "note_fa": "تصویر رسمی مدل یا خانواده محصول؛ لوگوی خود سازنده ممکن است روی دستگاه باشد. مجوز بازنشر مستقل بررسی نشده است."
+      }
+    ]
+  },
+  {
+    "file": "images/ja-715.webp",
+    "sha256": "c57ab0348399e2cb3229cc71a69982c0c10c4db2b0a938625ea86896659d58a1",
+    "sources": [
+      {
+        "key": "ja-715",
+        "product_ids": [
+          129
+        ],
+        "source_page": "https://www.jasolar.eu/es/productos/jam66d46-lb",
+        "source_image": "https://www.jasolar.eu/fileadmin/_processed_/c/4/csm_JAM_66_D46_LB_frontal_vorne_1_65f5d37513.webp",
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "local_path": "images/ja-715.webp",
+        "width": 1920,
+        "height": 1874,
+        "sha256": "b760198b2296ca9489464963bf5ac10b1676ddad2c027fdb106b670867ff86cc",
+        "reviewed_at_jalali": "1405/07/22",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified",
+        "note_fa": "تصویر رسمی مدل یا خانواده محصول؛ لوگوی خود سازنده ممکن است روی دستگاه باشد. مجوز بازنشر مستقل بررسی نشده است."
+      }
+    ]
+  },
+  {
+    "file": "images/solis-eh50.webp",
+    "sha256": "31d9f9ec61420e17252a7f1c626edc8ab684a35b20e14cc62c64d8fd39013204",
+    "sources": [
+      {
+        "key": "solis-eh50",
+        "product_ids": [
+          93
+        ],
+        "source_page": "https://www.solisinverters.com/global/energy_storage_inverters33/S6-EH3P(30-50)K-H-ND_gl.html",
+        "source_image": "https://cmsdata.solisinverters.com/upload/2024-07-04/2024-07-04-172338_1720085018504.png",
+        "match_type": "manufacturer_product_family",
+        "review": "visually_checked_no_third_party_website_watermark",
+        "local_path": "images/solis-eh50.png",
+        "width": 972,
+        "height": 1080,
+        "sha256": "b7bc361a0413b320fea710ff4797416597af3859b886a22ab36b36733e9c5031",
+        "reviewed_at_jalali": "1405/07/22",
+        "license_status": "manufacturer_copyright_reuse_permission_not_verified",
+        "note_fa": "تصویر رسمی مدل یا خانواده محصول؛ لوگوی خود سازنده ممکن است روی دستگاه باشد. مجوز بازنشر مستقل بررسی نشده است."
+      }
+    ]
+  }
+]

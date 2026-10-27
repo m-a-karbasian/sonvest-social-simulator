@@ -1,0 +1,12 @@
+simulator.env
+.env
+.site/
+.venv/
+venv/
+__pycache__/
+*.pyc
+tests/output/
+*.log
+backups/
+*.sql
+*.zip

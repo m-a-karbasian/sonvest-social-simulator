@@ -1,0 +1,5 @@
+* text=auto
+*.sh text eol=lf
+*.php text eol=lf
+*.py text eol=lf
+assets/shared/fonts/*-OFL.txt -whitespace

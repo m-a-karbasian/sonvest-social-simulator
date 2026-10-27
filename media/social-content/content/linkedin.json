@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "id": "li-video-001",
+      "platform": "linkedin",
+      "type": "video",
+      "title": "What does a 4-hour outage cost your business? (video)",
+      "campaign": "business-continuity",
+      "campaignOrder": 7,
+      "status": "ready",
+      "demo": true,
+      "media": "linkedin/videos/demo-li-video-001.mp4",
+      "poster": "linkedin/thumbnails/demo-li-video-001.jpg",
+      "subtitles": [{ "src": "linkedin/videos/demo-li-video-001.en.vtt", "lang": "en", "label": "English" }],
+      "text": "What does a 4-hour power outage cost your business?\n\nFor a shop, workshop or office it is rarely just \"a few dark hours\": card machines and registers go offline, refrigerated stock is at risk, cameras and network equipment stop, and orders slip.\n\nOur emergency power packages combine a hybrid inverter, a lithium battery and a panel board, sized for your essential loads — not for the whole building. Solar panels are not part of these packages, and backup time always depends on your consumption.\n\nWant to know which package fits your business? Send us your essential loads or request a quotation — prices and stock are confirmed by our team.",
+      "hashtags": ["#EnergyResilience", "#SMEs", "#SolarEnergy", "#BackupPower", "#SONVEST"],
+      "reactions": 214,
+      "comments": 18,
+      "reposts": 9,
+      "impressions": 6240,
+      "publishedLabel": "3h",
+      "videoMeta": { "duration": 15, "aspectRatio": "16:9", "resolution": "1280x720" },
+      "timeline": [
+        { "title": "Hook", "start": 0, "end": 3, "description": "A light flickers off: “What does a 4-hour outage cost your business?”" },
+        { "title": "Main Content", "start": 3, "end": 11, "description": "Emergency power packages — hybrid inverter, lithium battery, panel board — sized for essential loads. Honest note: panels not included." },
+        { "title": "CTA", "start": 11, "end": 15, "description": "Request a quotation; pricing and stock confirmed by the team." }
+      ],
+      "strategy": {
+        "goal": "Awareness among decision makers",
+        "audience": "SME owners, facility and operations managers",
+        "funnelStage": "Top of Funnel",
+        "hook": "What does a 4-hour outage cost your business?",
+        "message": "Backup power is a business-continuity decision; packages are sized to essential loads.",
+        "cta": "Request a quotation / send your essential loads",
+        "channel": "LinkedIn company page, boosted to SME decision makers",
+        "kpi": "Video completion rate, profile visits, quotation requests"
+      }
+    },
+    {
+      "id": "li-post-001",
+      "platform": "linkedin",
+      "type": "image",
+      "title": "Solar equipment supply for businesses (Persian)",
+      "campaign": "business-continuity",
+      "campaignOrder": 8,
+      "status": "ready",
+      "demo": true,
+      "media": "linkedin/images/demo-li-post-001.jpg",
+      "aspectRatio": "1.91:1",
+      "alt": "SONVEST banner: solar panel, hybrid inverter and lithium battery product photos.",
+      "text": "تأمین پنل خورشیدی، اینورتر، باتری و بسته برق اضطراری برای کسب‌وکارها؛ با استعلام شفاف قیمت و موجودی.\n\nاگر می‌دانید چه می‌خواهید، چند قلم را یکجا استعلام بگیرید. اگر نمی‌دانید، نیاز کسب‌وکارتان را بگویید تا مسیر مناسب و اطلاعات لازم مشخص شود.\n\nهر قیمت با واحد پول، مبنا و تاریخ به‌روزرسانی نمایش داده می‌شود و موجودی تا تأیید نهایی رزرو نمی‌شود.",
+      "hashtags": ["#انرژی_خورشیدی", "#تجهیزات_خورشیدی", "#B2B", "#SONVEST"],
+      "reactions": 156,
+      "comments": 11,
+      "reposts": 6,
+      "impressions": 4310,
+      "publishedLabel": "1d",
+      "strategy": {
+        "goal": "Positioning — what SONVEST does",
+        "audience": "Persian-speaking B2B buyers, installers and SME owners",
+        "funnelStage": "Middle of Funnel",
+        "message": "Transparent quotations for solar equipment and emergency power packages.",
+        "cta": "Request a quotation on the website",
+        "channel": "LinkedIn company page"
+      }
+    },
+    {
+      "id": "li-text-001",
+      "platform": "linkedin",
+      "type": "text",
+      "title": "Why we quote instead of showing a checkout (mixed FA/EN)",
+      "campaign": "business-continuity",
+      "campaignOrder": 9,
+      "status": "draft",
+      "demo": true,
+      "text": "چرا در سانوست به‌جای «افزودن به سبد خرید»، استعلام می‌گیریم؟\n\nIn solar equipment, price and stock change quickly — and the right inverter or battery depends on your loads, not on a product photo.\n\nبه همین دلیل:\n• قیمت هر کالا با واحد، مبنا و تاریخ به‌روزرسانی نمایش داده می‌شود\n• موجودی در پیش‌فاکتور تأیید می‌شود، نه در لحظه ثبت\n• اگر نیازتان را ندانید، «بررسی نیاز کسب‌وکار» مسیر مناسب را نشان می‌دهد\n\nThe result: fewer surprises after the order, and equipment that actually fits the job.\n\nسؤال شما درباره استعلام چیست؟ در کامنت بنویسید 👇",
+      "hashtags": ["#B2B", "#SolarEnergy", "#شفافیت_قیمت", "#SONVEST"],
+      "reactions": 98,
+      "comments": 23,
+      "reposts": 4,
+      "impressions": 2875,
+      "publishedLabel": "2d",
+      "strategy": {
+        "goal": "Trust and engagement",
+        "audience": "Procurement managers and installers comparing suppliers",
+        "funnelStage": "Middle of Funnel",
+        "hook": "Why quote instead of a checkout?",
+        "message": "Quotations give accurate prices, confirmed stock and equipment that fits the loads.",
+        "cta": "Comment with your question about quotations",
+        "channel": "LinkedIn company page + founder reshare"
+      }
+    },
+    {
+      "id": "li-carousel-001",
+      "platform": "linkedin",
+      "type": "carousel",
+      "title": "Choosing solar equipment: 3 questions (document carousel)",
+      "documentTitle": "Choosing solar equipment for your business — 3 questions",
+      "campaign": "buying-guide",
+      "campaignOrder": 2,
+      "status": "ready",
+      "demo": true,
+      "media": [
+        "linkedin/carousels/demo-li-carousel-001-1.jpg",
+        "linkedin/carousels/demo-li-carousel-001-2.jpg",
+        "linkedin/carousels/demo-li-carousel-001-3.jpg",
+        "linkedin/carousels/demo-li-carousel-001-4.jpg",
+        "linkedin/carousels/demo-li-carousel-001-5.jpg"
+      ],
+      "aspectRatio": "4:5",
+      "text": "Before you request a quotation for solar equipment, answer three questions.\n\nThey decide whether you need a grid-tied, hybrid or off-grid system — and how big the battery should be. Swipe through the guide 👉\n\nNot sure about the answers? Our business needs assessment walks you through them step by step.",
+      "hashtags": ["#SolarEnergy", "#BuyingGuide", "#SMEs", "#SONVEST"],
+      "reactions": 327,
+      "comments": 26,
+      "reposts": 31,
+      "impressions": 9480,
+      "publishedLabel": "4d",
+      "strategy": {
+        "goal": "Education and saves/reposts",
+        "audience": "Business buyers and installers early in their research",
+        "funnelStage": "Middle of Funnel",
+        "hook": "3 questions before you buy solar equipment",
+        "message": "Goal, essential loads and grid connection determine the right system.",
+        "cta": "Use the business needs assessment",
+        "channel": "LinkedIn document post"
+      }
+    },
+    {
+      "id": "li-carousel-002",
+      "platform": "linkedin",
+      "type": "carousel",
+      "title": "Equipment we supply (image + text slides, catalog photos)",
+      "campaign": "buying-guide",
+      "campaignOrder": 4,
+      "status": "published-concept",
+      "demo": true,
+      "media": [
+        { "src": "@catalog/images/ja-715.webp", "title": "Solar panels", "text": "Monocrystalline modules for commercial rooftops and ground-mount projects." },
+        { "src": "@catalog/images/solis-eh50.webp", "title": "Hybrid inverters", "text": "Grid-tied operation and backup power from one unit." },
+        { "src": "@catalog/images/growatt-hope-5-0l-lw-b1.webp", "title": "Lithium batteries", "text": "Rack-mount storage sized to your essential loads." },
+        { "title": "Request a quotation", "text": "Send one item or a full equipment list. Prices, stock and delivery time are confirmed in the pro-forma invoice." }
+      ],
+      "aspectRatio": "1:1",
+      "text": "From single components to complete emergency power packages — here is what we supply for business projects.\n\nProduct photos come from our catalog; specifications and warranty terms are listed per model on the website.",
+      "hashtags": ["#SolarPanels", "#Inverters", "#EnergyStorage", "#SONVEST"],
+      "reactions": 142,
+      "comments": 7,
+      "reposts": 5,
+      "impressions": 3920,
+      "publishedLabel": "1w",
+      "strategy": {
+        "goal": "Product awareness",
+        "audience": "Installers and EPC contractors",
+        "funnelStage": "Middle of Funnel",
+        "message": "One supplier for panels, inverters and batteries, with specifications per model.",
+        "cta": "Request a quotation"
+      }
+    }
+  ]
+}
